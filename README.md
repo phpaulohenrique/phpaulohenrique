@@ -25,6 +25,8 @@ I focus on back-end development with Node.js and Go, building REST APIs and micr
 
 💬 Feel free to reach out if you want to discuss tech, collaborate, or just chat!
 
+paulomelo.developer@gmail.com
+
 
 #### Connect with me
   
