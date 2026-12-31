@@ -1,6 +1,6 @@
-### Olá👋
+### Ol á👋
 
-Sou **Paulo Melo**, Desenvolvedor de Software Full Stack com mais de 3 anos de experiência, sendo mais de 2 anos em uma fintech de pagamentos.
+Sou **Paulo**, Desenvolvedor de Software Full Stack com mais de 3 anos de experiência, sendo mais de 2 anos em uma fintech de pagamentos.
 
 Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em **Back-end com Node.js, TypeScript, NestJS e Go**, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
@@ -12,7 +12,7 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em **Bac
 - System design
 
 ### 🚀 Principais resultados
-- Desenvolvi um microsserviço em Go capaz de gerar relatórios com mais de 100 mil linhas a partir de milhões de transações.
+- Desenvolvi um microsserviço em Go, com 20+ templates de relatórios, capaz de gerar relatórios com mais de 100 mil linhas a partir de milhões de transações.
 - Desenvolvi um microsserviço de checkout, processando aproximadamente 2 mil transações por hora.
 - Reduzi o tempo de resposta de endpoints de 20s para 2s utilizando Redis e otimizações de paginação.
 - Implementei observabilidade com Sentry, contribuindo para reduzir mais de 80% dos erros inesperados.
