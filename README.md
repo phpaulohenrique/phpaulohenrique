@@ -1,6 +1,6 @@
 ### Olá👋
 
-Sou **Paulo Melo**, Desenvolvedor de Software com mais de 3 anos de experiência, sendo mais de 2 anos em uma fintech de pagamentos.
+Sou **Paulo Melo**, Desenvolvedor de Software Full Stack com mais de 3 anos de experiência, sendo mais de 2 anos em uma fintech de pagamentos.
 
 Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em **Back-end com Node.js, TypeScript, NestJS e Go**, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
