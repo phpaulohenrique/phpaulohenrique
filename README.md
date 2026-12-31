@@ -1,44 +1,44 @@
-### Hi there 👋
+### Olá👋
 
-I'm Paulo Henrique, a Back-end Developer with 3+ years of experience, 2+ of them in a payment gateway fintech. I hold a degree in Systems Analysis and Development, and I also have a background in QA and System Support.
+Sou **Paulo Melo**, Desenvolvedor de Software com mais de 3 anos de experiência, sendo mais de 2 anos em uma fintech de pagamentos.
 
-I focus on back-end development with Node.js and Go, building REST APIs and microservices with asynchronous processing and messaging, while staying comfortable with front-end technologies.
+Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em **Back-end com Node.js, TypeScript, NestJS e Go**, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
-### 💳 What I work with
-- Pix, card payments, payment split and MED (Pix refunds)
-- Onboarding, KYC and regulatory requirements
-- Production support (L3) and hotfixes
+### 💳 Experiência
+- Pix, cartão, split de pagamentos e MED.
+- Onboarding, KYC e integrações financeiras.
+- Mensageria, processamento assíncrono e suporte N3.
+- Arquitetura de microsserviços e otimização de performance.
 
-### 🚀 Highlights
-- Built a reporting microservice in Go that streams data directly to disk, generating reports with 100k+ rows from millions of transactions without exhausting memory
-- Built a checkout microservice (shopping cart and orders)
-- Cut response time from 20s to 2s using Redis caching with revalidation and cursor pagination
+### 🚀 Principais resultados
+- Desenvolvi um microsserviço em Go capaz de gerar relatórios com mais de 100 mil linhas a partir de milhões de transações.
+- Desenvolvi um microsserviço de checkout, processando aproximadamente 2 mil transações por hora.
+- Reduzi o tempo de resposta de endpoints de 20s para 2s utilizando Redis e otimizações de paginação.
+- Implementei observabilidade com Sentry, contribuindo para reduzir mais de 80% dos erros inesperados.
 
-![Node](https://img.shields.io/badge/Node-05122A?style=flate&logo=nodedotjs)
-![Nest](https://img.shields.io/badge/NestJS-05122A?style=flate&logo=nestjs&logoColor=E92747)
-![TypeScript](https://img.shields.io/badge/TypeScript-05122A?.svg?style=flate&logo=typescript&logoColor=0248b8)
-![Go](https://img.shields.io/badge/Golang-05122A?.svg?style=flate&logo=Go&logoColor=0248b8)
-![Java](https://img.shields.io/badge/Java-05122A?.svg?style=flate&logo=Java&logoColor=0248b8)
-![React](https://img.shields.io/badge/ReactJS-05122A?.svg?style=flate&logo=react&logoColor=0098d4)
-![Next JS](https://img.shields.io/badge/NextJS-05122A?style=flate&logo=next.js&logoColor=0d0d0d)  
+### 🛠️ Tecnologias
 
+![Node.js](https://img.shields.io/badge/Node.js-05122A?style=flat&logo=nodedotjs)
+![NestJS](https://img.shields.io/badge/NestJS-05122A?style=flat&logo=nestjs&logoColor=E92747)
+![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript&logoColor=3178C6)
+![Go](https://img.shields.io/badge/Go-05122A?style=flat&logo=go&logoColor=00ADD8)
+![Java](https://img.shields.io/badge/Java-05122A?style=flat&logo=openjdk)
+![React](https://img.shields.io/badge/React-05122A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-05122A?style=flat&logo=next.js)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-05122A?style=flat&logo=mongodb)
+![Redis](https://img.shields.io/badge/Redis-05122A?style=flat&logo=redis)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-05122A?style=flat&logo=rabbitmq)
+![AWS](https://img.shields.io/badge/AWS-05122A?style=flat&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker)
+![Sentry](https://img.shields.io/badge/Sentry-05122A?style=flat&logo=sentry)
 
-💬 Feel free to reach out if you want to discuss tech, collaborate, or just chat!
+### 📫 Contato
 
-paulomelo.developer@gmail.com
+💬 Aberto a trocar experiências, conversar sobre tecnologia e colaborar em projetos
 
+📧 paulomelo.developer@gmail.com
 
-#### Connect with me
-  
-<a    href="https://www.linkedin.com/in/paulo-henrique-melo/" target="_blank">
-  <img height="20px" src="https://img.shields.io/badge/-Paulo Henrique-05122A?style=flate&logo=Linkedin&logoColor=FFF"/>
+<a href="https://www.linkedin.com/in/paulo-henrique-melo/" target="_blank">
+  <img height="20px" src="https://img.shields.io/badge/-Paulo Henrique-05122A?style=flat&logo=Linkedin&logoColor=FFF"/>
 </a>
-
- 
-
-  
-
-  
-  
-  
-  
