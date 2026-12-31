@@ -1,8 +1,8 @@
-### Ol á👋
+### Olá 👋
 
-Sou **Paulo**, Desenvolvedor de Software Full Stack com mais de 3 anos de experiência, sendo mais de 2 anos em uma fintech de pagamentos.
+Me chamo **Paulo**, Desenvolvedor de Software Full Stack com mais de 3 anos de experiência, sendo mais de 2 anos em uma fintech de pagamentos.
 
-Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em **Back-end com Node.js, TypeScript, NestJS e Go**, desenvolvendo APIs REST, microsserviços e integrações financeiras.
+Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em Back-end com Node.js, TypeScript, NestJS e Go, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
 ### 💳 Experiência
 - Pix, cartão, split de pagamentos, ecossistema de pagamentos e MED.
@@ -33,6 +33,10 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em **Bac
 ![AWS](https://img.shields.io/badge/AWS-05122A?style=flat&logo=amazonaws)
 ![Docker](https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker)
 ![Sentry](https://img.shields.io/badge/Sentry-05122A?style=flat&logo=sentry)
+
+### 📚 Estudos e interesses
+
+Atualmente, estou aprofundando meus conhecimentos em Inteligência Artificial, Cybersecurity e Arquitetura de Software, explorando novas tecnologias e práticas para desenvolver sistemas cada vez mais eficientes e seguros.
 
 ### 📫 Contato
 
