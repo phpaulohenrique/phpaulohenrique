@@ -37,7 +37,7 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em Back-
 
 ### 📚 Estudos e interesses
 
-Atualmente, estou aprofundando meus conhecimentos em Inteligência Artificial, Cybersecurity e Arquitetura de Software, explorando novas tecnologias e práticas para desenvolver sistemas cada vez mais eficientes e seguros.
+Atualmente, estou aprofundando meus conhecimentos em Cloud, Inteligência Artificial e Arquitetura de Software, explorando novas tecnologias e práticas para desenvolver sistemas cada vez mais eficientes e seguros.
 
 ### 📫 Contato
 
