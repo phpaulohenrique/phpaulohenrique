@@ -46,5 +46,5 @@ Atualmente, estou aprofundando meus conhecimentos em Cloud, Inteligência Artifi
 📧 paulomelo.developer@gmail.com
 
 <a href="https://www.linkedin.com/in/paulo-henrique-melo/" target="_blank">
-  <img height="20px" src="https://img.shields.io/badge/-Paulo Henrique-05122A?style=flat&logo=Linkedin&logoColor=FFF"/>
+  <img height="20px" src="https://img.shields.io/badge/-Paulo Melo-05122A?style=flat&logo=Linkedin&logoColor=FFF"/>
 </a>
