@@ -32,6 +32,7 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em Back-
 ![Redis](https://img.shields.io/badge/Redis-05122A?style=flat&logo=redis)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-05122A?style=flat&logo=rabbitmq)
 ![AWS](https://img.shields.io/badge/AWS-05122A?style=flat&logo=amazonaws)
+![GCP](https://img.shields.io/badge/GCP-05122A?style=flat&logo=googleclould)
 ![Docker](https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker)
 ![Sentry](https://img.shields.io/badge/Sentry-05122A?style=flat&logo=sentry)
 
