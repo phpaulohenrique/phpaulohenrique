@@ -40,7 +40,7 @@ Atualmente, estou aprofundando meus conhecimentos em Inteligência Artificial, C
 
 ### 📫 Contato
 
-💬 Aberto a trocar experiências, conversar sobre tecnologia e colaborar em projetos
+💬 Aberto a conversar e colaborar em projetos
 
 📧 paulomelo.developer@gmail.com
 
