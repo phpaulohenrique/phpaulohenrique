@@ -5,10 +5,11 @@ Sou **Paulo Melo**, Desenvolvedor de Software Full Stack com mais de 3 anos de e
 Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em **Back-end com Node.js, TypeScript, NestJS e Go**, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
 ### 💳 Experiência
-- Pix, cartão, split de pagamentos e MED.
+- Pix, cartão, split de pagamentos, ecossistema de pagamentos e MED.
 - Onboarding, KYC e integrações financeiras.
 - Mensageria, processamento assíncrono e suporte N3.
 - Arquitetura de microsserviços e otimização de performance.
+- System design
 
 ### 🚀 Principais resultados
 - Desenvolvi um microsserviço em Go capaz de gerar relatórios com mais de 100 mil linhas a partir de milhões de transações.
