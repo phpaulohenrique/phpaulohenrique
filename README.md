@@ -10,6 +10,7 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em Back-
 - Mensageria, processamento assíncrono e suporte N3.
 - Arquitetura de microsserviços e otimização de performance.
 - System design
+- Processo de release
 
 ### 🚀 Principais resultados
 - Desenvolvi um microsserviço em Go, com 20+ templates de relatórios, capaz de gerar relatórios com mais de 100 mil linhas a partir de milhões de transações.
