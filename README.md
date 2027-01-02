@@ -17,7 +17,6 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, trabalho principalm
 ![NestJS](https://img.shields.io/badge/NestJS-05122A?style=flat&logo=nestjs&logoColor=E92747)
 ![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript&logoColor=3178C6)
 ![Go](https://img.shields.io/badge/Go-05122A?style=flat&logo=go&logoColor=00ADD8)
-![Java](https://img.shields.io/badge/Java-05122A?style=flat&logo=openjdk)
 ![React](https://img.shields.io/badge/React-05122A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-05122A?style=flat&logo=next.js)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql)
