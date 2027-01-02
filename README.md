@@ -2,7 +2,7 @@
 
 Me chamo **Paulo**, Desenvolvedor de Software com mais de 3 anos e meio de experiência.
 
-Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, trabalho com Node.js, TypeScript, NestJS e Go, desenvolvendo APIs REST, microsserviços e integrações financeiras.
+Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, trabalho principalmente com Node.js, TypeScript, NestJS e Go, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
 ### 💳 Experiência
 - Pix, cartão, split de pagamentos, ecossistema de pagamentos e MED.
