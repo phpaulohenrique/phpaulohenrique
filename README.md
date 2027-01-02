@@ -1,6 +1,6 @@
 ### Olá
 
-Me chamo Paulo, Desenvolvedor de Software com mais de 3 anos e meio de experiência.
+Me chamo Paulo, sou Desenvolvedor de Software com mais de 3 anos e meio de experiência.
 
 Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, trabalho principalmente com Node.js, TypeScript, NestJS e Go, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
