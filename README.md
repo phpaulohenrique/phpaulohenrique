@@ -7,6 +7,7 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, tenho foco em Back-
 ### 💳 Experiência
 - Pix, cartão, split de pagamentos, ecossistema de pagamentos e MED.
 - Onboarding, KYC e integrações financeiras.
+- Demandas full stack
 - Mensageria, processamento assíncrono e suporte N3.
 - Arquitetura de microsserviços e otimização de performance.
 
