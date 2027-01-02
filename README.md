@@ -1,6 +1,6 @@
-### Olá 👋
+### Olá
 
-Me chamo **Paulo**, Desenvolvedor de Software com mais de 3 anos e meio de experiência.
+Me chamo Paulo, Desenvolvedor de Software com mais de 3 anos e meio de experiência.
 
 Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, trabalho principalmente com Node.js, TypeScript, NestJS e Go, desenvolvendo APIs REST, microsserviços e integrações financeiras.
 
@@ -12,7 +12,6 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, trabalho principalm
 - Arquitetura de microsserviços e otimização de performance.
 
 ### 🛠️ Tecnologias
-
 ![Node.js](https://img.shields.io/badge/Node.js-05122A?style=flat&logo=nodedotjs)
 ![NestJS](https://img.shields.io/badge/NestJS-05122A?style=flat&logo=nestjs&logoColor=E92747)
 ![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript&logoColor=3178C6)
@@ -29,11 +28,9 @@ Formado em Análise e Desenvolvimento de Sistemas pelo IFMT, trabalho principalm
 ![Sentry](https://img.shields.io/badge/Sentry-05122A?style=flat&logo=sentry)
 
 ### 📚 Estudos e interesses
-
 Atualmente, estou aprofundando meus conhecimentos em Cloud, IA e Arquitetura de Software, explorando novas tecnologias e práticas para desenvolver sistemas cada vez mais eficientes e seguros.
 
 ### 📫 Contato
-
 💬 Aberto a conversar e colaborar em projetos
 
 📧 paulomelo.developer@gmail.com
